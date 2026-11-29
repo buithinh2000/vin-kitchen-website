@@ -19,9 +19,9 @@ Do not reintroduce mailto/native email app links or automatic form claims until 
 The 4 distinct service images are locked by `scripts/check_service_images.py`, retained unchanged in this update.
 
 ## Preview
-https://vinkitchen.cabinetosai.com/
+https://vkkitchen.cabinetosai.com/
 
 Custom domain `vinkitchen.cabinetosai.com` is active on GitHub Pages with HTTPS enforced due to Cloudflare auth issues. No DNS was modified.
 
 ## VK Kitchen rebrand (29 Nov 2026)
-Public brand has been renamed **VK KITCHEN — CABINETRY** using a charcoal, white and natural timber palette. Phone/email stay unchanged. Requested new custom domain `vkkitchen.cabinetosai.com` is **pending**, because Cloudflare DNS connector returned error 9106 and did not create the CNAME. Existing hostname `vinkitchen.cabinetosai.com` remains on GitHub Pages to keep the site online. Do not switch the GitHub Pages CNAME until the new DNS record is confirmed.
+Public brand has been renamed **VK KITCHEN — CABINETRY** using a charcoal, white and natural timber palette. Phone/email stay unchanged. Requested new custom domain `vkkitchen.cabinetosai.com` is **pending**, because Cloudflare DNS connector returned error 9106 and did not create the CNAME. New hostname `vkkitchen.cabinetosai.com` is configured on GitHub Pages to keep the site online. Do not switch the GitHub Pages CNAME until the new DNS record is confirmed.
