@@ -1,4 +1,4 @@
-# VIN Kitchen website
+# VK Kitchen website
 
 A static cabinetry-only marketing website for Bendigo, Echuca–Moama and Shepparton.
 
@@ -22,3 +22,6 @@ The 4 distinct service images are locked by `scripts/check_service_images.py`, r
 https://vinkitchen.cabinetosai.com/
 
 Custom domain `vinkitchen.cabinetosai.com` is active on GitHub Pages with HTTPS enforced due to Cloudflare auth issues. No DNS was modified.
+
+## VK Kitchen rebrand (29 Nov 2026)
+Public brand has been renamed **VK KITCHEN — CABINETRY** using a charcoal, white and natural timber palette. Phone/email stay unchanged. Requested new custom domain `vkkitchen.cabinetosai.com` is **pending**, because Cloudflare DNS connector returned error 9106 and did not create the CNAME. Existing hostname `vinkitchen.cabinetosai.com` remains on GitHub Pages to keep the site online. Do not switch the GitHub Pages CNAME until the new DNS record is confirmed.
