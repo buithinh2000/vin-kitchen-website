@@ -21,7 +21,10 @@ The 4 distinct service images are locked by `scripts/check_service_images.py`, r
 ## Preview
 https://vkkitchen.cabinetosai.com/
 
-Custom domain `vinkitchen.cabinetosai.com` is active on GitHub Pages with HTTPS enforced due to Cloudflare auth issues. No DNS was modified.
+Custom domain `vkkitchen.cabinetosai.com` is active on GitHub Pages with HTTPS enforced due to Cloudflare auth issues. No DNS was modified.
 
 ## VK Kitchen rebrand (29 Nov 2026)
 Public brand has been renamed **VK KITCHEN — CABINETRY** using a charcoal, white and natural timber palette. Phone/email stay unchanged. Requested new custom domain `vkkitchen.cabinetosai.com` is **pending**, because Cloudflare DNS connector returned error 9106 and did not create the CNAME. New hostname `vkkitchen.cabinetosai.com` is configured on GitHub Pages to keep the site online. Do not switch the GitHub Pages CNAME until the new DNS record is confirmed.
+
+## Brand final — VK Kitchen Cabinetry
+The confirmed identity is **VK KITCHEN — CABINETRY**, with charcoal V and timber K on white, matching the owner's VK Kitchen signage reference. Logo is a scalable SVG vector adaptation of the approved sign in `assets/vk-kitchen-logo.svg`. Favicon: `assets/vk-favicon.svg`. Do not reintroduce a VIN Kitchen header, old theme logo or branded email subject. The existing contact email `vinkitchencab@gmail.com` is intentional until the owner changes email accounts. Run `python3 scripts/check_vk_brand.py` before publishing.
